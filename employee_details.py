@@ -1,15 +1,17 @@
-def employee details(name, emp id,department, salary):
+def employee_details(name, emp_id, department, salary):
     result = (
-        f"employee name: {name}\n"
-        f"employee id: {emp_id}\n"
-        f"department: {department}\n"
-        f"salary: {salary}"
+        f"Employee Name: {name}\n"
+        f"Employee ID: {emp_id}\n"
+        f"Department: {department}\n"
+        f"Salary: {salary}"
     )
     return result
-if__name__=="__main__":
-    name = "alice"
+
+
+if __name__ == "__main__":
+    name = "Alice"
     emp_id = "E1001"
-    department = "it"
+    department = "IT"
     salary = 55000
+
     print(employee_details(name, emp_id, department, salary))
-    
